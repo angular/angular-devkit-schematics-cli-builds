@@ -1,6 +1,6 @@
 {
   "name": "@angular-devkit/schematics-cli",
-  "version": "22.4.0-next.1+sha-be98ab6",
+  "version": "22.4.0-next.1+sha-971cf2a",
   "description": "Angular Schematics - CLI",
   "homepage": "https://github.com/angular/angular-cli",
   "bin": {
@@ -21,8 +21,8 @@
   ],
   "schematics": "./collection.json",
   "dependencies": {
-    "@angular-devkit/core": "github:angular/angular-devkit-core-builds#be98ab6",
-    "@angular-devkit/schematics": "github:angular/angular-devkit-schematics-builds#be98ab6",
+    "@angular-devkit/core": "github:angular/angular-devkit-core-builds#971cf2a",
+    "@angular-devkit/schematics": "github:angular/angular-devkit-schematics-builds#971cf2a",
     "@inquirer/prompts": "10.0.0"
   },
   "repository": {
